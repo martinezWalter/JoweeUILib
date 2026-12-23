@@ -58,7 +58,7 @@ afterEvaluate {
 
                 groupId = "com.github.martinezWalter.JoweeUILib"
                 artifactId = "jowee-ui-components"
-                version = "v1.0.0"
+                version = "1.0.0"
             }
         }
     }
