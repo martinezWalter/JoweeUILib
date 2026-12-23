@@ -58,9 +58,8 @@ afterEvaluate {
 
                 groupId = "com.github.martinezWalter.JoweeUILib"
                 artifactId = "jowee-ui-components"
-                version = providers.gradleProperty("version")
-                    .orElse("0.0.0-local")
-                    .get()
+
+                version = rootProject.version.toString()
             }
         }
     }

@@ -4,3 +4,6 @@ plugins {
     alias(libs.plugins.compose.compiler)
     id("maven-publish")
 }
+version = providers.gradleProperty("version")
+    .orElse("0.0.0-local")
+    .get()
